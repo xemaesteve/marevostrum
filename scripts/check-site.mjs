@@ -33,6 +33,8 @@ for (const name of pages) {
     if (/^(?:https?:|mailto:|tel:|data:|\/\/)/i.test(value)) continue;
     const [pathPart] = value.split(/[?#]/);
     if (!pathPart || pathPart === "/") continue;
+    // Served by Vercel at runtime, not included in the static build.
+    if (pathPart === "/_vercel/insights/script.js") continue;
     let decoded;
     try { decoded = decodeURIComponent(pathPart); } catch {
       failures.push(name + ": invalid URL escape " + value); continue;
