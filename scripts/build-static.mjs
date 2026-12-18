@@ -13,7 +13,12 @@ const photographs = [
   'images/apartamentos/perla/perla-1-nueva.jpg',
   'images/apartamentos/perla/cocina-perla.jpg',
   'images/apartamentos/perla/habitacion-perla-2.jpg',
-  'images/apartamentos/perla/piscina-perla.jpg'
+  'images/apartamentos/perla/piscina-perla.jpg',
+  'images/apartamentos/santa maria/bano-santa-maria.jpg',
+  'images/apartamentos/santa maria/cocina-santa-maria.jpg',
+  'images/apartamentos/santa maria/habitacion-santa-maria.jpg',
+  'images/apartamentos/santa maria/plaza-vistas-santa-maria.jpg',
+  'images/apartamentos/santa maria/salon-cocina-balcon-santa-maria.jpg'
 ];
 
 await rm(dist, { recursive: true, force: true });

@@ -30,6 +30,8 @@ for (const name of pages) {
   for (const match of source.matchAll(/\b(?:href|src|poster)\s*=\s*["']([^"']+)["']/gi)) urls.push(match[1]);
   for (const match of source.matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)/gi)) urls.push(match[1]);
   for (const value of urls) {
+    // Provided by Vercel at runtime, outside the static build.
+    if (value === "/_vercel/insights/script.js") continue;
     if (/^(?:https?:|mailto:|tel:|data:|\/\/)/i.test(value)) continue;
     const [pathPart] = value.split(/[?#]/);
     if (!pathPart || pathPart === "/") continue;
